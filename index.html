@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>HALLOW.SINGLE</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+</head>
+<body>
+<main id="overlay">
+  <h1>HALLOW.SINGLE</h1>
+  <p id="status">Loading the forest…</p>
+  <button id="vr" disabled>Enter VR</button>
+  <button id="flat" disabled>Play without VR</button>
+  <button id="mic">Enable microphone</button>
+  <label>Multiplayer server address
+    <input id="server" type="url" placeholder="wss://your-server.onrender.com" autocomplete="off">
+  </label>
+  <small>Without VR: drag to look, WASD to move, Space to jump, click the computer, P to pause.</small>
+</main>
+<div id="touch" hidden><button data-key="KeyW">▲</button><button data-key="Space">Jump</button><button data-key="KeyP">Menu</button></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
